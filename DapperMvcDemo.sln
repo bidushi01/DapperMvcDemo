@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DapperMvcDemo.UI", "DapperMvcDemo.UI\DapperMvcDemo.UI.csproj", "{8A2FA1A4-1584-46FA-91A6-75E5BE55834C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DapperMvcDemo.Data", "DapperMvcDemo.Data\DapperMvcDemo.Data.csproj", "{823A551B-7366-4796-941F-7A7299328D7F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A2FA1A4-1584-46FA-91A6-75E5BE55834C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A2FA1A4-1584-46FA-91A6-75E5BE55834C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A2FA1A4-1584-46FA-91A6-75E5BE55834C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A2FA1A4-1584-46FA-91A6-75E5BE55834C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{823A551B-7366-4796-941F-7A7299328D7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{823A551B-7366-4796-941F-7A7299328D7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{823A551B-7366-4796-941F-7A7299328D7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{823A551B-7366-4796-941F-7A7299328D7F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D833F219-8D5F-4C16-AFE8-4334B6302F90}
+	EndGlobalSection
+EndGlobal
